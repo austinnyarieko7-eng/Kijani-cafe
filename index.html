@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kijani Cafe Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand">Kijani<small>Cafe Manager</small></div>
+  <nav id="nav">
+    <button data-p="dash">Dashboard</button>
+    <button data-p="day">Open / close day</button>
+    <button data-p="orders">New order</button>
+    <button data-p="kitchen">Kitchen</button>
+    <button data-p="stock">Store &amp; restock</button>
+    <button data-p="expenses">Expenses</button>
+    <button data-p="records">Records</button>
+  </nav>
+  <div id="daypill" class="pill"></div>
+</aside>
+<main>
+  <header class="top">
+    <button id="menuBtn" aria-label="Menu">&#9776;</button>
+    <h1 id="title"></h1>
+    <span id="alerts" class="badge"></span>
+  </header>
+  <section id="view"></section>
+</main>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
