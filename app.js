@@ -35,7 +35,7 @@ const seed = () => ({
   ],
   // recipe = bill of quantities: what one serving uses from the store
   menu: [
-    { id: 'chips', name: 'Chips', price: 150, recipe: { pot: 0.3, oil: 0.05 } },
+    { id: 'chips', name: 'Chips', price: 70, recipe: { pot: 0.3, oil: 0.05 } },
     { id: 'chapati', name: 'Chapati', price: 30, recipe: { flour: 0.1, oil: 0.02 } },
     { id: 'tea', name: 'Tea', price: 50, recipe: { milk: 0.2, sugar: 0.02 } },
     { id: 'soda', name: 'Soda', price: 70, recipe: { soda: 1 } },
